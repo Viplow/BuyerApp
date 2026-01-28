@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "B2B Buyer",
+    "slug": "buyer-app-react-native",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#1a365d"
+    },
+    "ios": { "supportsTablet": true },
+    "android": {
+      "adaptiveIcon": { "backgroundColor": "#1a365d" },
+      "permissions": ["android.permission.DETECT_SCREEN_CAPTURE"]
+    }
+  }
+}

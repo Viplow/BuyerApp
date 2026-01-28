@@ -1,0 +1,59 @@
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+# Native
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# Debug / logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.log
+.npm
+.eslintcache
+
+# Env and secrets
+.env
+.env.local
+.env.*.local
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.sublime-*
+
+# Build / coverage
+coverage/
+build/
+*.tsbuildinfo
+
+# iOS (when present)
+ios/Pods/
+ios/build/
+*.xcuserstate
+
+# Android (when present)
+android/build/
+android/.gradle/
+android/app/build/
+android/**/*.apk
+*.hprof
